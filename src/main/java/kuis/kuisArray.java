@@ -3,6 +3,10 @@ package kuis;
 public class kuisArray {
 
     public static void main(String[] args) {
+        int[] age;
+	age = new int[5]; 
+
+        
         int[] nilai = {7, 3, 2, 5, 1};
         int n = nilai.length;
         float total = 0, rataRata = 0;
